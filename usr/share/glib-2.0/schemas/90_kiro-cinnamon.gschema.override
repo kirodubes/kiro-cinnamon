@@ -1,2 +1,7 @@
 [org.cinnamon.desktop.background]
 picture-uri='file:///usr/share/backgrounds/kiro/kiro-wallpaper.jpg'
+
+# Kiro: alacritty is the terminal on every Kiro desktop (ctrl + alt + t, "Open in Terminal")
+[org.cinnamon.desktop.default-applications.terminal]
+exec='alacritty'
+exec-arg='-e'
