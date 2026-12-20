@@ -8,6 +8,8 @@ they changed the setting themselves.
 | Path | What |
 |---|---|
 | `/usr/share/glib-2.0/schemas/90_kiro-cinnamon.gschema.override` | the Kiro defaults below |
+| `/usr/bin/kiro-cinnamon-premium-key` | ctrl + alt + h: opens KiroTux Cinnamon Premium when installed, otherwise an offline page about it in the web browser |
+| `/usr/share/kiro-cinnamon/kirotux-cinnamon-premium/` | that offline page: every tab and every look of the app |
 
 - **Wallpaper:** the Kiro wallpaper (`org.cinnamon.desktop.background picture-uri`).
 - **Terminal:** alacritty is the default terminal (`org.cinnamon.desktop.default-applications.terminal`). Cinnamon's own ctrl + alt + t and Nemo's "Open in Terminal" use it.
